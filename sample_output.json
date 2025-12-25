@@ -1,0 +1,39 @@
+[
+  {
+    "source": "g2",
+    "company": "Slack",
+    "title": "Great collaboration tool for remote teams",
+    "review": "Slack has transformed how our team communicates. The channels make it easy to organize conversations by topic, and the integrations with other tools are seamless. Highly recommend for any remote or distributed team.",
+    "rating": 4.5,
+    "reviewer": "Product Manager",
+    "date": "2024-05-18"
+  },
+  {
+    "source": "g2",
+    "company": "Slack",
+    "title": "Excellent messaging platform",
+    "review": "We've been using Slack for over 2 years now. The interface is intuitive, notifications work well, and the search functionality is powerful. The only downside is it can get expensive for larger teams.",
+    "rating": 4.0,
+    "reviewer": "John Doe",
+    "date": "2024-06-20"
+  },
+  {
+    "source": "capterra",
+    "company": "Microsoft Teams",
+    "title": "Solid alternative to Slack",
+    "review": "Microsoft Teams integrates well with our Office 365 setup. The video calling is reliable and the file sharing is convenient. However, the interface can be cluttered at times.",
+    "rating": 4.0,
+    "reviewer": "IT Director",
+    "date": "2024-07-15"
+  },
+  {
+    "source": "trustradius",
+    "company": "Zoom",
+    "title": "Best video conferencing solution",
+    "review": "Zoom has been our go-to solution for video meetings. The quality is excellent, breakout rooms work great, and the recording feature is very useful. The mobile app is also well-designed.",
+    "rating": 5.0,
+    "reviewer": "Operations Manager",
+    "date": "2024-08-10"
+  }
+]
+
